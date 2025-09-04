@@ -35,6 +35,6 @@ header:
 ###  Description ###
 
 Ce cours est la suite de {% ue L1-IP-1 %}
-
-
-{% include alert info="<b>Cette page est à compléter</b>" %}
+Dans ce cours les différents types de variables seront présentés et utilisés en travaux pratiques (TP).
+Les TP d'une durée de 3h consisteront à principalement décomposer un algorithme en procédures simples dans le langage Python.
+L'objectif est de gagner en autonomie pour définir un algorithme à partir d'un énoncé et le coder en langage Python
