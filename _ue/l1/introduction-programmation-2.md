@@ -33,8 +33,5 @@ header:
 ---
 
 ###  Description ###
-
-Ce cours est la suite de {% ue L1-IP-1 %}
-
-
-{% include alert info="<b>Cette page est à compléter</b>" %}
+Ce cours est la suite de l'UE initiation à la programmation 1.
+Ce cours permettra de maîtriser les différents type de données. Les séances de TP de 3h permettront de résoudre un problème en écrivant un algorithme. L'objectif est ensuite d'écrire le code Python correspondant de manière structurée.
